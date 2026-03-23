@@ -73,7 +73,7 @@ fig = px.scatter(
     trendline="ols",
     labels={
         "avg_pm25": "Average PM2.5 (µg/m³)",
-        "life_expectancy": "Life Expectancy"
+        "life_expectancy": "Life Expectancy (years)"
     },
     title="Higher Air Pollution is Associated with Lower Life Expectancy"
 )
